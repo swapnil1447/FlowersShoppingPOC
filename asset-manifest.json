@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/FlowersShoppingPOC/static/css/main.c51e70b6.css",
+    "main.js": "/FlowersShoppingPOC/static/js/main.0d20d634.js",
+    "static/js/453.5860e45b.chunk.js": "/FlowersShoppingPOC/static/js/453.5860e45b.chunk.js",
+    "index.html": "/FlowersShoppingPOC/index.html",
+    "main.c51e70b6.css.map": "/FlowersShoppingPOC/static/css/main.c51e70b6.css.map",
+    "main.0d20d634.js.map": "/FlowersShoppingPOC/static/js/main.0d20d634.js.map",
+    "453.5860e45b.chunk.js.map": "/FlowersShoppingPOC/static/js/453.5860e45b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c51e70b6.css",
+    "static/js/main.0d20d634.js"
+  ]
+}
